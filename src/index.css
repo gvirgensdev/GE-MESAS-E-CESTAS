@@ -484,3 +484,66 @@ body {
   color: #ffffff;
   text-decoration: underline;
 }
+
+/* BOTÃO MENU HAMBÚRGUER */
+
+.menu-toggle {
+    display: none;
+    background: transparent;
+    border: none;
+    color: #59654b;
+    font-size: 28px;
+    cursor: pointer;
+    width: 44px;
+    height: 44px;
+}
+
+/* RESPONSIVIDADE DO HEADER */
+
+@media (max-width: 768px) {
+
+    .header {
+        position: relative;
+        flex-direction: row;
+        justify-content: space-between;
+        padding: 15px 5%;
+        gap: 10px;
+    }
+
+    .logo {
+        font-size: 22px;
+    }
+
+    .menu-toggle {
+        display: block;
+        flex-shrink: 0;
+    }
+
+    .menu {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background-color: #faf7f2;
+        flex-direction: column;
+        gap: 0;
+        padding: 10px 5%;
+        z-index: 1000;
+        box-shadow: 0 8px 15px rgba(0, 0, 0, 0.08);
+    }
+
+    .menu.ativo {
+        display: flex;
+    }
+
+    .menu a {
+        font-size: 16px;
+        padding: 15px 0;
+        border-bottom: 1px solid #e5dfd5;
+    }
+
+    .menu a:last-child {
+        border-bottom: none;
+    }
+}
